@@ -1,4 +1,4 @@
-<h2 align="center"> Gdocker </h2>
+<h2 align="center"> Gdorker </h2>
 
 **Overview:**
 A simple Python based CLI tool for google dorking!
@@ -65,12 +65,12 @@ python Gdorker.py
 _OR_
 
 ```shell
-python3 Gdoker.py
+python3 Gdorker.py
 ````
 
 **Examples:**
 ```
-python Gdocker.py --site xyzwebsite.xyz
+python Gdorker.py --site xyzwebsite.xyz
 ```
 **Future Improvements:**
 
