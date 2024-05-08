@@ -1,7 +1,3 @@
-**Module/Class Name:**
-
-GoogleSearch
-
 **Description:**
 
 This module performs a Google search using the provided search query and retrieves the search results. It then parses the HTML content of the search results to extract titles, links, and snippets for each search result entry.
